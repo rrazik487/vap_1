@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#4fb3e8">
+<title>Job tracker</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#10223a;--mute:#4b5d73;--sky:#4fb3e8;--skyink:#0b2236;--card:#f3f8fc;--line:#d9e6f0}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1726;--ink:#e8f1fa;--mute:#9fb3c8;--sky:#1e6a96;--skyink:#f2f9ff;--card:#12233a;--line:#22385a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+header{background:var(--sky);color:var(--skyink);padding:28px 20px}
+main,header>div{max-width:520px;margin:0 auto;width:100%}
+h1{margin:0;font-size:clamp(28px,7vw,38px);line-height:1.1}
+header p{margin:8px 0 0;opacity:.85}
+main{padding:24px 20px;display:grid;gap:14px}
+a.btn{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px;min-height:44px}
+a.btn:focus-visible{outline:3px solid #e8630a;outline-offset:2px}
+a.btn b{display:block;font-size:19px}
+a.btn span{color:var(--mute);font-size:14px}
+footer{margin-top:auto;padding:20px;text-align:center;color:var(--mute);font-size:13px}
+</style>
+</head>
+<body>
+<header><div><h1>Job tracker</h1><p>Sign in with Google to open it. No data is shown here.</p></div></header>
+<main>
+  <a class="btn" href="https://script.google.com/macros/s/AKfycbxawGyxSPKjUApzbTtsbZA4GTCZJd_6FBADUVK0qYV5y_UORJNxoHCtRc8LnU7_OP-B/exec">
+    <b>Razik</b><span>Full tracker with updates</span>
+  </a>
+  <a class="btn" href="https://script.google.com/macros/s/AKfycbzxkMOy49kAqJwKWCCU42majjCCNYDGgWC1egp_zPYprmy9AuUibT6bQ2OKPTdXP7EM3g/exec">
+    <b>View only</b><span>For people Razik has shared the tracker with</span>
+  </a>
+</main>
+<footer><a href="https://razik.xyz/" style="color:inherit">razik.xyz</a></footer>
+</body>
+</html>
